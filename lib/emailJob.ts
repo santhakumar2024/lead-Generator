@@ -188,11 +188,19 @@ export async function runEmailJob(targetEmails?: string[]): Promise<JobResult> {
         }
 
         try {
+            const body = lead['Email Body'] || '';
+            const htmlBody = body.replace(/\r?\n/g, '<br />');
+
             await transporter.sendMail({
                 from: `"${process.env.SMTP_FROM_NAME || 'LeadGen'}" <${process.env.SMTP_USER}>`,
                 to: lead.Email,
                 subject: lead.Subject,
-                text: lead['Email Body'], // Uses 'text' instead of 'html' to preserve line breaks
+                text: body,
+                html: `
+                    <div style="font-family: inherit; line-height: 1.5; color: #333;">
+                        ${htmlBody}
+                    </div>
+                `,
             });
             lead.Status = 'completed';
             result.sent++;
