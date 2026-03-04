@@ -4,17 +4,28 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
+    "dev:server": "node server.js",
     "build": "next build",
     "start": "next start",
+    "start:server": "NODE_ENV=production node server.js",
     "lint": "eslint"
   },
   "dependencies": {
+    "csv-parse": "^6.1.0",
+    "csv-stringify": "^6.6.0",
+    "dotenv": "^17.3.1",
+    "googleapis": "^171.4.0",
     "next": "16.1.6",
+    "node-cron": "^4.2.1",
+    "nodemailer": "^8.0.1",
     "react": "19.2.3",
-    "react-dom": "19.2.3"
+    "react-dom": "19.2.3",
+    "xlsx": "^0.18.5"
   },
   "devDependencies": {
     "@types/node": "^20",
+    "@types/node-cron": "^3.0.11",
+    "@types/nodemailer": "^6.4.23",
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^9",

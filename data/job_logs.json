@@ -1,0 +1,78 @@
+[
+  {
+    "timestamp": "2026-03-04T03:09:50.603Z",
+    "total": 20,
+    "pending": 3,
+    "sent": 0,
+    "failed": 0,
+    "errors": [
+      "Job was cancelled by user."
+    ]
+  },
+  {
+    "timestamp": "2026-03-04T02:40:33.623Z",
+    "total": 20,
+    "pending": 20,
+    "sent": 20,
+    "failed": 0,
+    "errors": []
+  },
+  {
+    "timestamp": "2026-03-03T17:58:16.993Z",
+    "total": 20,
+    "pending": 0,
+    "sent": 0,
+    "failed": 0,
+    "errors": [
+      "No pending leads found."
+    ]
+  },
+  {
+    "timestamp": "2026-03-03T17:52:20.862Z",
+    "total": 20,
+    "pending": 10,
+    "sent": 10,
+    "failed": 0,
+    "errors": []
+  },
+  {
+    "timestamp": "2026-03-03T17:38:14.705Z",
+    "total": 160,
+    "pending": 0,
+    "sent": 0,
+    "failed": 0,
+    "errors": [
+      "No pending leads found."
+    ]
+  },
+  {
+    "timestamp": "2026-03-03T12:11:53.274Z",
+    "total": 0,
+    "pending": 0,
+    "sent": 0,
+    "failed": 0,
+    "errors": [
+      "Drive lookup failed: File \"lead.xlsx\" not found in Google Drive."
+    ]
+  },
+  {
+    "timestamp": "2026-03-03T11:45:30.204Z",
+    "total": 0,
+    "pending": 0,
+    "sent": 0,
+    "failed": 0,
+    "errors": [
+      "Drive lookup failed: File \"lead generation client.xlsx\" not found in Google Drive."
+    ]
+  },
+  {
+    "timestamp": "2026-03-03T06:24:49.890Z",
+    "total": 0,
+    "pending": 0,
+    "sent": 0,
+    "failed": 0,
+    "errors": [
+      "Drive lookup failed: File \"lead generation client.csv\" not found in Google Drive."
+    ]
+  }
+]
